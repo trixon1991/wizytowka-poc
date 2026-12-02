@@ -230,6 +230,37 @@ details a { display: inline-block; padding: 11px 0; margin: -11px 0; white-space
   .block svg { width: 70px; height: 70px; }
 }
 
+/* Dla kogo */
+.who { padding: 72px var(--edge) 0; }
+.who > div p { margin-top: 14px; max-width: 46ch; }
+.who ul { margin-top: 30px; }
+.who li { position: relative; padding: 18px 0 18px 48px; }
+.who li + li { border-top: 2px solid var(--sage-light); }
+.who li::before { content: ''; position: absolute; left: 2px; top: 23px; width: 24px; height: 24px; border-radius: 0 100% 0 100%; background: var(--sage); }
+.who li p { margin-top: 2px; }
+
+/* Uprawnienia i droga zawodowa */
+.about .licence { margin-top: 22px; padding: 18px 22px; border-radius: 26px; background: var(--green); color: var(--cream); }
+.about { padding-bottom: 56px; }
+.path { margin: 0 12px 72px; padding: 40px 24px; border-radius: 32px; background: var(--sage-light); }
+.path-intro > p { margin-top: 14px; }
+.path .training li { background: var(--white); }
+.path ol { margin-top: 38px; }
+.path ol li { position: relative; padding: 0 0 30px 40px; }
+.path ol li:last-child { padding-bottom: 0; }
+.path ol li::before { content: ''; position: absolute; left: 0; top: 5px; width: 20px; height: 20px; border: 5px solid var(--green); border-radius: 50%; }
+.path ol li:not(:last-child)::after { content: ''; position: absolute; left: 8px; top: 31px; bottom: 1px; border-left: 3px dotted var(--sage); }
+.path ol p { margin-top: 6px; }
+@media (min-width: 768px) {
+  .who { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(40px, 7vw, 110px); padding-top: 120px; }
+  .who ul { margin-top: -18px; }
+  .who h3 { font-size: 1.45rem; }
+  .about { padding-bottom: 88px; }
+  .path { margin: 0 var(--edge) 112px; padding: clamp(40px, 6vw, 80px); border-radius: 56px; display: grid; grid-template-columns: 5fr 6fr; gap: clamp(32px, 6vw, 96px); }
+  .path ol { margin-top: 6px; }
+  .path ol li { padding-bottom: 38px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
